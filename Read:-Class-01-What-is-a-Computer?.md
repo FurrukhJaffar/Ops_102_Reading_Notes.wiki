@@ -3,11 +3,11 @@
 
 ## How is a hardware hack different than a software hack?
 
-Hardware hacks tend to leave a virtually perpetual back door open to attacks. Hard to pull off, but once accessed, difficult to trace. 
+Hardware hacks tend to leave a virtually perpetual back door open to attacks. Hard to pull off, big rewards, but leaves a trace.
 
 ## What are the two ways for spies to alter a computer’s hardware?
 
-There are two ways for spies to alter the guts of computer equipment. One, known as interdiction, consists of manipulating devices as they’re in transit from manufacturer to customer. This approach is favored by U.S. spy agencies, according to documents leaked by former National Security Agency contractor Edward Snowden. The other method involves seeding changes from the very beginning.
+There are two ways to do this: In transit or at source.
 
 ## Explain how the hack worked.
 
