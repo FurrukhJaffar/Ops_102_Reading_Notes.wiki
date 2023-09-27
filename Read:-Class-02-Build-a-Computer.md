@@ -1,18 +1,20 @@
 This is a short assignment-related wiki that will outline the _**Reading: Class 02**_ task as assigned to the Ops 102 Self-Pacers.
 
+### Why Does This Topic Matter
+
 This topic - as it relates to the this module - is critical in two distinct ways:
 
 * Knowledge, Skills, and Ability to identify each component
 * Why, What, and Where to use the best possible configuration to strengthen end-to-end protection
 
-Questions to consider:
+### **Questions to consider**:
 
-1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
-2. What details are you looking for when finding a motherboard which fits your processor?
-3. What are the tradeoffs you’d evaluate while selecting a storage device?
-4. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+### 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
+### 2. What details are you looking for when finding a motherboard which fits your processor?
+### 3. What are the tradeoffs you’d evaluate while selecting a storage device?
+### 4. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 
-1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
+### 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 
 The Core calculates what the speed executes.
 
@@ -39,7 +41,7 @@ Legacy support is great for software. When it comes to motherboards, it's import
 ### Price
 All things done, it's fairly important to consider a healthy balance between wants and needs. Splurging on the next best thing whilst lagging in critical components isn't a healthy disposition.
 
-3. What are the tradeoffs you’d evaluate while selecting a storage device?
+### 3. What are the tradeoffs you’d evaluate while selecting a storage device?
 
 For personal data storage needs:
 
@@ -56,7 +58,7 @@ For Clients:
 - Compliance
 - Cost
 
-4. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+### 4. Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 
 I would use the human anatomy as a reference point, and start with an overview of the most important components of a computer system.
 
