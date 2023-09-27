@@ -1,5 +1,10 @@
 This is a short assignment-related wiki that will outline the _**Reading: Class 02**_ task as assigned to the Ops 102 Self-Pacers.
 
+This topic - as it relates to this module - is critical in two distinct ways:
+
+* Knowledge, Skills, and Ability to identify each component
+* Why, What, and Where to use the best possible configuration to strengthen end-to-end protection, within a specific budget.
+
 ### **Questions to consider**:
 
 ### 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
