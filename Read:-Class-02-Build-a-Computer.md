@@ -1,5 +1,7 @@
 This is a short assignment-related wiki that will outline the _**Reading: Class 02**_ task as assigned to the Ops 102 Self-Pacers.
 
+**### Why Does This Topic Matter**
+
 This topic - as it relates to this module - is critical in two distinct ways:
 
 * Knowledge, Skills, and Ability to identify each component
