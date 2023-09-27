@@ -5,7 +5,7 @@ This topic - as it relates to the this module - is critical in two distinct ways
 
 Questions to consider:
 
-[Ttyt](Https://)
+[Ttyt](https://github.com/FurrukhJaffar/Ops_102_Reading_Notes/wiki/Read:-Class-02-Build-a-Computer#1-which-is-better-in-a-cpu-more-cores-or-higher-speed-under-which-circumstances-is-that-true-how-many-cpu-cores-does-a-computer-need)
 [Rrrr](Https://)
 [Eeee](Https://)
 [Fffg](Https://)
