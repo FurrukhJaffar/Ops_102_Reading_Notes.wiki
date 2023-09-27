@@ -1,7 +1,7 @@
 This topic - as it relates to this module - is critical in two distinct ways:
 
 * Knowledge, Skills, and Ability to identify each component
-* Why, What, and Where to use the best possible configuration to strengthen end-to-end protection
+* Why, What, and Where to use the best possible configuration to strengthen end-to-end protection, within a specific budget.
 
 Questions to consider:
 
