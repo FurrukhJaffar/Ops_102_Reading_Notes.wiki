@@ -15,7 +15,7 @@ Consider two separate settings: 1) a gaming computer and an 2) a regular desktop
 
 A higher Clock Speed is sufficient for single-thread computations even with single, or lesser cores. However, multi-tasking, resource-intensive tasks (editing software, gaming, CAD, etc.) will need both higher cores and speeds to get the job done without slowing things down, or worse, overheat.  
 
-2. What details are you looking for when finding a motherboard which fits your processor?
+### 2. What details are you looking for when finding a motherboard which fits your processor?
 
 ### Leave for Intel What Belongs to Intel
 This is about socket compatibility - motherboard socket type must match CPU socket types. In other words, AMD CPUs need AMD-compatible motherboards.
